@@ -38,6 +38,7 @@ export const NAV_LINKS = [
   { id: "about", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
-  { id: "services", label: "Education" }
+  { id: "certifications", label: "Certifications" },
+  { id: "education", label: "Education" }
 ];
 

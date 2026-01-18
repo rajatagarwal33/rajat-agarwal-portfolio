@@ -3,9 +3,9 @@ import { education } from "../../data/education";
 import { GraduationCap, MapPin, Calendar, CheckCircle } from "lucide-react";
 import FadeIn from "../animations/FadeIn";
 
-const Services = () => {
+const Education = () => {
   return (
-    <section id="services" className="relative py-20 bg-black overflow-hidden">
+    <section id="education" className="relative py-20 bg-black overflow-hidden">
       {/* Background blobs */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 opacity-20 rounded-full blur-3xl" />
@@ -114,4 +114,4 @@ const Services = () => {
   );
 };
 
-export default Services;
+export default Education;
