@@ -36,6 +36,30 @@ export const projects = [
     demoUrl: "",
     githubUrl: "https://github.com/rajatagarwal33/AuctionIt",
   },
+
+{
+  id: 4,
+  title: "TaskFlow — Full Stack Task Management System",
+  description:
+    "Full-stack Secure task manager application",
+  image: "/images/projects/TaskFlow.png",
+  category: "Full Stack Web Application",
+  technologies: [
+    "Node.js",
+    "TypeScript",
+    "Next.js",
+    "React",
+    "SQL",
+    "Prisma/TypeORM",
+    "JWT Authentication",
+    "REST APIs",
+    "bcrypt"
+  ],
+  demoUrl: "https://task-management-system-one-nu.vercel.app",
+  githubUrl: "https://github.com/rajatagarwal33/task-management-system",
+},
+
+
 ];
 
 export const categories = [

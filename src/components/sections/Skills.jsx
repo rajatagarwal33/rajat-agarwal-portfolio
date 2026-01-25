@@ -28,54 +28,44 @@ const getProgressPercentage = (level) => {
 };
 
 const Skills = () => {
-  const skillCategories = {
-    Languages: [
-      skills.find((s) => s.name === "JavaScript"),
-      skills.find((s) => s.name === "TypeScript"),
-      skills.find((s) => s.name === "Python"),
-    ].filter(Boolean),
+const skillCategories = {
+  Languages: skills.filter(s =>
+    ["JavaScript","TypeScript","Python","C","C++","Java"].includes(s.name)
+  ),
 
-    Frontend: [
-      skills.find((s) => s.name === "React.js"),
-      skills.find((s) => s.name === "HTML5"),
-      skills.find((s) => s.name === "CSS3"),
-      skills.find((s) => s.name === "Tailwind CSS"),
-      skills.find((s) => s.name === "Bootstrap"),
-    ].filter(Boolean),
+  Frontend: skills.filter(s =>
+    ["React.js","Next.js","HTML","CSS","Tailwind CSS","Bootstrap","Redux"].includes(s.name)
+  ),
 
-    Backend: [
-      skills.find((s) => s.name === "Node.js"),
-      skills.find((s) => s.name === "Express.js"),
-      skills.find((s) => s.name === "FastAPI"),
-      skills.find((s) => s.name === "Flask"),
-    ].filter(Boolean),
+  Backend: skills.filter(s =>
+    ["Node.js","Express.js","FastAPI","Flask"].includes(s.name)
+  ),
 
-    "APIs & Auth": [
-      skills.find((s) => s.name === "REST APIs"),
-      skills.find((s) => s.name === "WebSockets"),
-      skills.find((s) => s.name === "JWT Authentication"),
-    ].filter(Boolean),
+  Databases: skills.filter(s =>
+    ["PostgreSQL","MySQL","MongoDB"].includes(s.name)
+  ),
 
-    Databases: [
-      skills.find((s) => s.name === "PostgreSQL"),
-      skills.find((s) => s.name === "MySQL"),
-      skills.find((s) => s.name === "MongoDB"),
-    ].filter(Boolean),
+  "Cloud/DevOps": skills.filter(s =>
+    ["AWS","Azure","Docker","Kubernetes","Vercel","Netlify"].includes(s.name)
+  ),
 
-    "Cloud/DevOps": [
-      skills.find((s) => s.name === "AWS (EC2, S3, Lambda)"),
-      skills.find((s) => s.name === "Docker"),
-      skills.find((s) => s.name === "Kubernetes"),
-    ].filter(Boolean),
+  "APIs & Auth": skills.filter(s =>
+    ["REST APIs","WebSockets","JWT","OAuth","State Synchronization","Postman"].includes(s.name)
+  ),
 
-    Tools: [
-      skills.find((s) => s.name === "Git"),
-      skills.find((s) => s.name === "GitHub"),
-      skills.find((s) => s.name === "Linux"),
-      skills.find((s) => s.name === "Postman"),
-      skills.find((s) => s.name === "GitHub Actions (CI/CD)"),
-    ].filter(Boolean),
-  };
+  "CI/CD & Version Control": skills.filter(s =>
+    ["Git","GitHub/GitLab","GitHub Actions"].includes(s.name)
+  ),
+
+  "UI/UX": skills.filter(s =>
+    ["Figma","FigJam"].includes(s.name)
+  ),
+
+  Testing: skills.filter(s =>
+    ["Jest","Cypress","Selenium","Cucumber"].includes(s.name)
+  ),
+};
+
 
   return (
     <section id="skills" className="relative py-20 bg-black overflow-hidden">
